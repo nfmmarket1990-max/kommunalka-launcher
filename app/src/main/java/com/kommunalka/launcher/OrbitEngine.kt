@@ -1,4 +1,6 @@
 package com.kommunalka.launcher
+import androidx.compose.ui.graphics.drawscope.drawIntoCanvas
+import androidx.compose.ui.graphics.nativeCanvas
 
 import android.app.Activity
 import android.content.*
